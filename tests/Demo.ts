@@ -1,8 +1,10 @@
 let a=10;
 console.log("a",a);
 
+
 let score = 5;
-score = score + 3;
+ score = score + 3 - 8;
+
 console.log("Updated score:", score);
 
 let numbers = [1, 2, 3];
